@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "PropertyPincoder",
+    "slug": "landnest",
+    "version": "1.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.iiiqbets.landnest",
+      "buildNumber": "16",
+      "config": {
+        "googleMapsApiKey": "AIzaSyAZAU88Lr8CEkiFP_vXpkbnu1-g-PRigXU"
+      },
+
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "PropertyPincoder needs your location to show nearby properties.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "PropertyPincoder uses your location to improve map accuracy and property suggestions.",
+        
+        "NSCameraUsageDescription": "PropertyPincoder needs access to your camera to take property photos.",
+        "NSPhotoLibraryUsageDescription": "PropertyPincoder needs access to your photo library to upload property images.",
+        "NSPhotoLibraryAddUsageDescription": "PropertyPincoder needs permission to save property images to your gallery.",
+        
+        "NSMicrophoneUsageDescription": "PropertyPincoder needs microphone access for recording videos of properties.",
+        
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+
+    "extra": {
+      "eas": {
+        "projectId": "871f9304-86a0-4613-9015-3693710c7efc"
+      }
+    }
+  }
+}
